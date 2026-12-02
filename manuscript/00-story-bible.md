@@ -259,3 +259,35 @@ Ivo writes twice a month and lies in every letter about how much he's drinking. 
 - **The Tally claim (ch. 10)** is the first document in the Bar's history naming a pleader as her own debtor. Juno is still fighting it in the epilogue. It is the direct ancestor of what Rill does in ch. 16.
 - **Rill's father's insomnia (ch. 10)** is caused by her kiln plea and is never undone. He sleeps badly for the rest of his life. The epilogue does not fix it.
 - **Never used:** chosen one, prophecy, dark lord, ancient evil, training montage with a sword, love triangle, a mentor who dies to motivate the hero, a villain who is revealed to be family.
+
+## 9. NAMES & TERMS CONFIRMED IN THE EDITED EDITION
+
+Canonised during the full edit (all spellings below are now fixed in the EPUB):
+
+| Name | Role / note |
+|---|---|
+| **Rill Vance** | 16. Narrator. Hears the Voices; bond-holder; offers herself in ch. 16. |
+| **Garrick Vance** | Her father. Ferryman. Loses his sleep to the kiln plea; never gets it fully back. |
+| **Marda Vance** | Her mother, three years dead; her coat goes with Nell. |
+| **Dov Vance** | Her brother, 15, through the ice five years before. |
+| **Nell Vance** | 9 → 10. Keeps the word list on ferry receipts; Spent in the epilogue. |
+| **Tib Hesk** | Neighbour at the bend; brings the Bracken news; loses a silver button in the epilogue. |
+| **Cob** | Master of the *Nan*; a mark and a half for the pair. |
+| **Petches, Brannock, Sarra Petch** | The bend emptying south in ch. 3. |
+| **P. Sennet** | Auditor, Fourth Bend. Writes *accident*; later writes the kiln Change. |
+| **Ivo Petrel** | Struck-off Barrister, 61, nine fingers (he counts one twice). Quill Street. |
+| **Osk Mundy** | 15. Opened at seven; wax in his ears; later an Auditor's assistant. |
+| **Juno Ferrow** | 17. Apprentice; her father is the Barrister. |
+| **Barrister Ferrow** | Juno's father. Believes the answer is another measurement. |
+| **Hesper (Amsel, H.)** | 73. Pleaded the Tarn Wethers plague at 33. Nameless until the woman with the basin spells it into Rill's palm. |
+| **Meris** | The man with the potato in the burned-inn village; silent since harvest. |
+| **Hollis** | Lock keeper in Case 382, the Drowned Bell; lost the hearing in one ear. |
+| **Corbie's / Vask / the Falls / Tarn Wethers / Bracken Ferry** | Fixed place names. |
+| **Dowsett's Staunch** | The lock where the woman comes aboard. |
+
+### Rules fixed by the ch. 16 plea
+
+- **A plea reaches only what the contact reaches.** Ferrow: *"You cannot bargain with the entire country through one paving stone."* A paving stone that straddles the boundary carries a plea into the Hush; that is the whole mechanism of the climax, and it must never widen.
+- **The Change must be asked for, not merely taken.** The stone *asks*; it does not compel. Rill can still lift her hand. Hesper's forty years of pleas never once produced a question, which is why *"It asked"* lands.
+- **The price named aloud is the price paid.** Rill names her hearing and the names in her book; nothing else may be added to it later.
+- **Ferrow's release:** *"A bond without work is not a bond."* The Tally debt for Nell's treatment dies with the bond. The debt to Garrick does not — the release does not pay him back, and the epilogue keeps that unresolved.
