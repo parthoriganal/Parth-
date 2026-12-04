@@ -1,7 +1,7 @@
 # THE SILENCE BARGAIN
 ### Story bible & chapter plan
 
-**Genre:** Epic fantasy (YA) · **POV:** close third person, past tense, single POV (Rill Vance) · **Length:** 30,000–35,000 words · **Structure:** prologue + 16 chapters + epilogue
+**Genre:** Epic fantasy (YA) · **POV:** close third person, past tense, single POV (Rill Vance) · **Length:** ~40,000 words (as built: 39,916) · **Structure:** prologue + 16 chapters + epilogue
 
 **Primary theme:** the cost of power. **Supporting threads:** loss, found family, courage.
 
@@ -259,3 +259,36 @@ Ivo writes twice a month and lies in every letter about how much he's drinking. 
 - **The Tally claim (ch. 10)** is the first document in the Bar's history naming a pleader as her own debtor. Juno is still fighting it in the epilogue. It is the direct ancestor of what Rill does in ch. 16.
 - **Rill's father's insomnia (ch. 10)** is caused by her kiln plea and is never undone. He sleeps badly for the rest of his life. The epilogue does not fix it.
 - **Never used:** chosen one, prophecy, dark lord, ancient evil, training montage with a sword, love triangle, a mentor who dies to motivate the hero, a villain who is revealed to be family.
+
+
+---
+
+## 9. POST-DRAFT REVISION LOG
+
+Added after the completed manuscript was read through in full. Records changes made to the
+manuscript after the first publication build, so continuity is not re-broken.
+
+1. **Ch. 15 — staging fix.** A line was originally addressed by Ferrow to Juno mid-argument
+   before she was established as being at that spot in the beat. It now goes to Hesper, which
+   is both correct staging and more pressure.
+2. **Ch. 16 — climax argument extended.** The stone now presses a second time and draws out
+   Rill's less flattering admission (that she enjoyed being the one who acted; that she was
+   tired of being "the girl who lost her brother"). This is an addition to the confession,
+   not a change to it. Her tithe is unchanged: hearing for the Voices, only that.
+3. **Ch. 16 — Juno's cost is now on the page.** She tears her witness copy rather than
+   signing it, forfeiting her apprenticeship. This is consistent with her epilogue letter:
+   she is still fighting the Tally claim at eighteen, in her own practice, paid in bread.
+   *Note:* the bible's AGE LOG lists Juno at 18 in the epilogue. Keep that. She does not
+   turn 21.
+4. **Ch. 16 — Osk chooses on the page.** He asks to walk the chain into the receding Hush
+   and removes his wax in front of everyone, accepting the pain. His epilogue outcome
+   (Auditor's assistant; wax out for good by the following winter) is now a consequence of a
+   decision he makes, not a summary.
+5. **Ch. 10 — compression.** Removed a redundant exchange and an unnecessary return to the
+   Hall. Content preserved: the kiln, the roll entry "Vance, G. — sleep. Probable match.",
+   and the Tally claim against herself.
+
+**Unchanged and still locked:** the dead have no Voice; Rill pays exactly one tithe (her
+Voices-hearing, in ch. 16); Garrick's insomnia is never undone; Hesper is never violent;
+Dov never speaks or appears; the epilogue's deliberate rule-break (one plea that asks, one
+that does not).
