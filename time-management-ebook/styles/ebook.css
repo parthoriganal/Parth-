@@ -1,0 +1,357 @@
+@charset "utf-8";
+
+/* ============================================================
+   Time Management — EPUB stylesheet
+   Reader-friendly, device-safe CSS2/3 subset.
+   ============================================================ */
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: "Noto Serif Devanagari", "Nirmala UI", Mangal, Kokila,
+               "Times New Roman", Georgia, serif;
+  font-size: 1em;
+  line-height: 1.55;
+  color: #1c1a17;
+  background: #ffffff;
+  margin: 0 5%;
+  padding: 0;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- headings ---------- */
+
+h1, h2, h3, h4 {
+  font-family: "Noto Serif Devanagari", "Nirmala UI", Mangal, Kokila,
+               "Times New Roman", Georgia, serif;
+  line-height: 1.25;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h1.chapter-label {
+  font-size: 0.85em;
+  font-weight: normal;
+  letter-spacing: 0.24em;
+  text-align: center;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  margin: 2.2em 0 0.5em 0;
+}
+
+h2.chapter-title {
+  font-size: 1.45em;
+  font-weight: normal;
+  font-style: italic;
+  text-align: center;
+  color: #2b2620;
+  margin: 0 0 0.4em 0;
+}
+
+.chapter-subtitle {
+  text-align: center;
+  font-style: italic;
+  color: #6b6257;
+  margin: 0 0 1.8em 0;
+  text-indent: 0;
+}
+
+h3 {
+  font-size: 1.15em;
+  color: #3d3428;
+  margin: 1.6em 0 0.5em 0;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid #e3d8c4;
+}
+
+h4 {
+  font-size: 1em;
+  color: #4a3f30;
+  margin: 1.3em 0 0.4em 0;
+}
+
+/* ---------- paragraphs ---------- */
+
+p {
+  margin: 0;
+  text-indent: 1.35em;
+  text-align: start;
+  orphans: 2;
+  widows: 2;
+}
+
+p.first, p.no-indent { text-indent: 0; }
+
+p.chapter-lead {
+  font-size: 1.06em;
+  line-height: 1.5;
+  color: #33302a;
+}
+
+/* ---------- emphasis ---------- */
+
+em { font-style: italic; }
+strong { font-weight: bold; }
+
+/* ---------- dialogue ---------- */
+
+p.dialogue { text-indent: 0; margin: 0.55em 0; }
+
+/* ---------- lists ---------- */
+
+ul, ol {
+  margin: 0.7em 0 1em 0;
+  padding-left: 1.6em;
+}
+li { margin: 0.35em 0; text-indent: 0; }
+ul.tight li, ol.tight li { margin: 0.2em 0; }
+
+ul.checklist { list-style: none; padding-left: 0.4em; }
+ul.checklist li {
+  text-indent: 0;
+  margin: 0.55em 0;
+  padding-left: 1.5em;
+  position: relative;
+}
+ul.checklist li::before {
+  content: "\2610";           /* ballot box */
+  position: absolute;
+  left: 0;
+  color: #8a6a3b;
+}
+
+/* ---------- callout boxes ---------- */
+
+.box {
+  margin: 1.2em 0;
+  padding: 0.9em 1.1em;
+  border: 1px solid #ddd0b8;
+  border-left: 4px solid #b08a4f;
+  background: #faf5ea;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.box p { text-indent: 0; margin: 0.4em 0; }
+.box .box-title {
+  font-weight: bold;
+  font-size: 0.92em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7a5a2e;
+  margin: 0 0 0.5em 0;
+}
+.box.tip { border-left-color: #4f8a5b; background: #f1f7f0; }
+.box.tip .box-title { color: #3c6b47; }
+.box.warn { border-left-color: #b4553f; background: #fbf1ee; }
+.box.warn .box-title { color: #8f3f2c; }
+.box.exercise { border-left-color: #3f6f9e; background: #eff4f9; }
+.box.exercise .box-title { color: #2f5578; }
+
+/* ---------- tables ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.95em;
+  page-break-inside: avoid;
+}
+caption {
+  caption-side: top;
+  font-style: italic;
+  text-align: left;
+  margin-bottom: 0.5em;
+  color: #5c5347;
+}
+th, td {
+  border: 1px solid #d8ccb5;
+  padding: 0.45em 0.6em;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f3ecdd; font-weight: bold; }
+tr { page-break-inside: avoid; }
+
+/* ---------- quotes / key idea ---------- */
+
+.keyidea {
+  margin: 1.3em 0;
+  padding: 0.8em 1.2em;
+  border-left: 3px solid #b08a4f;
+  font-style: italic;
+  color: #3d3428;
+  text-indent: 0;
+}
+.keyidea .ki-label {
+  display: block;
+  font-style: normal;
+  font-size: 0.8em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  margin-bottom: 0.4em;
+}
+
+/* ---------- takeaway strip ---------- */
+
+.takeaway {
+  margin: 1.5em 0 0.5em 0;
+  padding: 0.7em 1em;
+  background: #2b2620;
+  color: #f6efe2;
+  font-size: 0.95em;
+  text-indent: 0;
+  page-break-inside: avoid;
+}
+.takeaway .tw-label {
+  font-size: 0.78em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #d8b877;
+}
+
+/* ---------- section break ---------- */
+
+hr.section-break {
+  border: 0;
+  border-top: 1px solid #d8ccb5;
+  width: 40%;
+  margin: 2.2em auto;
+  text-align: center;
+}
+
+/* ---------- page breaks ---------- */
+
+.page-break { page-break-before: always; break-before: page; }
+.avoid-break { page-break-inside: avoid; break-inside: avoid; }
+
+/* ---------- front matter ---------- */
+
+.front p { text-indent: 0; text-align: center; margin: 0 0 0.9em 0; }
+
+.titlepage { padding-top: 3.5em; text-align: center; }
+.titlepage .book-kicker {
+  font-size: 0.85em;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  margin-bottom: 1.4em;
+}
+.titlepage h1.book-title {
+  font-size: 2.05em;
+  font-weight: normal;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  margin: 0 0 0.5em 0;
+}
+.titlepage .book-subtitle {
+  font-size: 1.1em;
+  font-style: italic;
+  color: #5c5347;
+  margin: 0 0 1.4em 0;
+}
+.titlepage hr.rule {
+  border: 0;
+  border-top: 1px solid #b08a4f;
+  width: 30%;
+  margin: 1.2em auto;
+}
+.titlepage .author-name {
+  font-size: 1.05em;
+  letter-spacing: 0.1em;
+  margin-top: 1.6em;
+}
+
+.copyright { padding-top: 2.5em; font-size: 0.85em; }
+.copyright p { text-align: left; text-indent: 0; margin: 0 0 0.8em 0; }
+.copyright p.book-title {
+  font-size: 1.1em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.4em;
+}
+
+/* ---------- table of contents ---------- */
+
+h1.toc-heading {
+  font-size: 1em;
+  font-weight: normal;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  margin: 2.2em 0 1.8em 0;
+  color: #2b2620;
+}
+nav.toc ol { list-style: none; margin: 0; padding: 0; }
+nav.toc li {
+  margin: 0 0 0.85em 0;
+  text-align: left;
+  text-indent: 0;
+}
+nav.toc a { color: inherit; text-decoration: none; }
+nav.toc .toc-label {
+  font-size: 0.78em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  margin-right: 0.6em;
+}
+nav.toc .toc-title { font-style: italic; }
+nav.toc .toc-part {
+  font-size: 0.85em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #5c5347;
+  margin: 1.5em 0 0.9em 0;
+  border-bottom: 1px solid #e3d8c4;
+  padding-bottom: 0.3em;
+}
+
+/* ---------- cover ---------- */
+
+body.cover-page { margin: 0; padding: 0; text-align: center; }
+img.cover-image {
+  display: block;
+  max-width: 100%;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ---------- worksheets ---------- */
+
+.worksheet { page-break-inside: auto; }
+.worksheet .ws-line {
+  border-bottom: 1px dotted #a99b83;
+  height: 1.8em;
+}
+.worksheet table.ws td { height: 1.8em; }
+.ws-grid { width: 100%; border-collapse: collapse; }
+.ws-grid td, .ws-grid th {
+  border: 1px solid #d8ccb5;
+  padding: 0.4em 0.5em;
+  height: 1.9em;
+  vertical-align: middle;
+}
+
+/* ---------- about author ---------- */
+
+.author-photo-placeholder {
+  width: 96px; height: 96px;
+  margin: 0 auto 1em auto;
+  border: 1px solid #d8ccb5;
+  background: #f3ecdd;
+}
+.about-author p { text-indent: 1.35em; }
+
+/* ---------- quick reference ---------- */
+
+.quickref p, .quickref li { font-size: 0.96em; }
+.quickref h3 { margin-top: 1.3em; }
+
+/* ---------- footnotes / small print ---------- */
+
+.small { font-size: 0.85em; color: #5c5347; }
+.note { font-size: 0.9em; color: #5c5347; text-indent: 0; }

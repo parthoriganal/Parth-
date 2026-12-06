@@ -1,0 +1,4 @@
+# build_epub.py unpacks the EPUB here while assembling it; it is a scratch copy
+build/pkg/
+__pycache__/
+*.pyc
