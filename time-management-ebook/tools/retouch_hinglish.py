@@ -40,6 +40,7 @@ COMPOUNDS = {
 # did not always pick.
 OVERRIDES = {
     "\u0938\u0940\u092e\u093e": "seema",   # सीमा (name)
+    "\u0906\u092f\u093e": "aaya",         # आया
 }
 
 
