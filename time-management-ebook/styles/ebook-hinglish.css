@@ -1,0 +1,168 @@
+@charset "utf-8";
+
+/* symbols that Noto Serif has no glyph for */
+@font-face { font-family: "Noto Symbols"; src: url("../Fonts/NotoSansSymbols2-Regular.ttf"); }
+
+/* Hinglish edition — Latin script, no complex shaping needed */
+
+html { font-size: 100%; }
+body {
+  font-family: "Noto Serif", "Noto Symbols", "Noto Serif Devanagari",
+               "Liberation Serif", Georgia, "Times New Roman", serif;
+  font-size: 1em;
+  line-height: 1.65;
+  color: #1c1a17;
+  margin: 0;
+  text-align: justify;
+}
+
+/* ---------- headings ---------- */
+h1, h2, h3, h4, h5, h6 { text-align: left; line-height: 1.3; font-weight: bold; }
+
+.chapter-label {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.72em;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  text-align: center;
+  margin: 1.6em 0 0.4em;
+}
+.chapter-title {
+  font-size: 1.5em;
+  text-align: center;
+  color: #2b2620;
+  margin: 0.2em 0 0.35em;
+}
+.chapter-subtitle {
+  font-style: italic;
+  text-align: center;
+  color: #6b6257;
+  margin: 0 0 1.6em;
+}
+h3 {
+  font-size: 1.12em;
+  color: #3d3428;
+  margin: 1.5em 0 0.5em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #e3d8c4;
+}
+h4 { font-size: 1em; color: #4a3f30; margin: 1.2em 0 0.4em; }
+
+/* ---------- text ---------- */
+p { margin: 0 0 0.85em; }
+p.first, p.chapter-lead { text-indent: 0; }
+p.chapter-lead { font-size: 1.06em; }
+strong, b { font-weight: bold; }
+em, i { font-style: italic; }
+.small, .note { font-size: 0.9em; color: #5c5347; }
+.chapter-lead { text-indent: 0; }
+
+ul, ol { margin: 0 0 1em; padding-left: 1.6em; }
+li { margin-bottom: 0.35em; }
+
+/* ---------- boxes ---------- */
+.box {
+  margin: 1.2em 0;
+  padding: 0.8em 1.1em;
+  border-left: 4px solid #b08a4f;
+  background: #faf5ea;
+  text-align: left;
+}
+.box .box-title {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+  margin: 0 0 0.6em;
+}
+.box p:last-child { margin-bottom: 0; }
+.box.tip { background: #f1f7f0; border-left-color: #4f8a5b; }
+.box.tip .box-title { color: #4f8a5b; }
+.box.warn { background: #fbf1ee; border-left-color: #b4553f; }
+.box.warn .box-title { color: #b4553f; }
+.box.exercise { background: #eff4f9; border-left-color: #3f6f9e; }
+.box.exercise .box-title { color: #3f6f9e; }
+
+/* ---------- checklist ---------- */
+.checklist { list-style: none; padding-left: 0; }
+.checklist li { padding-left: 1.6em; text-indent: -1.6em; }
+.checklist li::before { content: "\2610\00a0\00a0"; }
+
+/* ---------- key idea / takeaway ---------- */
+.keyidea {
+  border-left: 5px solid #b08a4f;
+  padding: 0.7em 1em;
+  margin: 1.2em 0;
+  background: #ffffff;
+}
+.keyidea .ki-label {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a6a3b;
+}
+.takeaway {
+  background: #2b2620;
+  color: #f6efe2;
+  padding: 0.9em 1.1em;
+  margin: 1.4em 0;
+}
+
+/* ---------- tables ---------- */
+table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.95em; }
+th, td { border: 1px solid #d8ccb5; padding: 0.45em 0.6em; text-align: left;
+         vertical-align: top; }
+th { background: #f3ecdd; font-weight: bold; }
+
+/* ---------- worksheet ---------- */
+.ws-grid { margin: 1em 0; }
+.ws-line { border-bottom: 1px solid #a99b83; height: 1.6em; margin: 0.2em 0; }
+
+/* ---------- page breaks ---------- */
+.page-break { page-break-before: always; }
+
+/* ---------- front matter ---------- */
+.front { text-align: center; }
+.titlepage { padding-top: 3.5em; }
+.book-kicker {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.8em; letter-spacing: 0.2em; text-transform: uppercase;
+  color: #8a6a3b; margin-bottom: 1em;
+}
+.book-title { font-size: 2.1em; color: #2b2620; margin: 0.2em 0; }
+.book-subtitle { font-size: 1.1em; color: #5c5347; font-style: italic; }
+.author-name {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.9em; letter-spacing: 0.15em; margin-top: 1.6em;
+}
+hr.rule { width: 30%; border: 0; border-top: 1px solid #b08a4f; margin: 1.4em auto; }
+
+.copyright { font-size: 0.9em; }
+.copyright p { margin-bottom: 0.7em; }
+
+/* ---------- toc ---------- */
+nav.toc { padding-top: 1.5em; }
+nav.toc .toc-heading { text-align: center; font-size: 1.4em; margin-bottom: 1em; }
+nav.toc ol { list-style: none; padding-left: 0; }
+nav.toc li { margin-bottom: 0.5em; }
+nav.toc .toc-label {
+  font-family: "Noto Sans", "Noto Symbols", "Liberation Sans", Arial, sans-serif;
+  font-size: 0.75em; letter-spacing: 0.12em; text-transform: uppercase;
+  color: #8a6a3b;
+}
+nav.toc .toc-title { margin-left: 0.5em; }
+
+/* ---------- cover ---------- */
+.cover-page { text-align: center; }
+.cover-image { width: 100%; height: auto; }
+
+/* ---------- quick reference ---------- */
+.quickref { font-size: 0.95em; }
+
+/* ---------- about ---------- */
+.about-author { font-size: 0.95em; }
