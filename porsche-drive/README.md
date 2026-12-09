@@ -61,3 +61,17 @@ Three.js (MIT), Vite (MIT); installed through the existing repository dependency
 ## Verification
 
 `npm run porsche:build` compiles the standalone project. `node porsche-drive/test/assets.mjs` checks the GLB integrity, author/license, wheel meshes, and HDR header. Optional `test/browser.mjs` uses playwright-core + @sparticuz/chromium (install locally with `npm install --no-save --package-lock=false playwright-core @sparticuz/chromium`). Linux browser system libraries must be available. It exercises loading, camera selection, paint, pause, credits and mobile layout, and saves ignored QA screenshots. GPU rendering is recommended; software rasterization is slow.
+
+## Generic GLB viewer download
+
+`downloads/porsche-911-compatible.glb` is a separate, uncompressed, self-contained
+car-only export for generic glTF 2.0 viewers. It has float geometry, embedded PNG
+textures and core metallic/roughness materials, with no required extensions.
+It uses the film's oxblood paint color, removes the redundant outer coat and baked
+shadow plane, and retains original author/license/source metadata. The driving
+animation and procedural city are **not** in this file. Geometry compression,
+material extensions and nonstandard image formats were removed to improve
+compatibility. Validated with Khronos glTF Validator: zero errors and warnings.
+Use `scripts/make-compatible.mjs` to regenerate (optional dependencies listed in
+that script). Download the file locally and drag it into your chosen viewer;
+a GitHub `blob` page URL is an HTML page, not a model URL.
