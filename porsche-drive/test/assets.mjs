@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const file=new URL('../public/models/porsche-930-web.glb',import.meta.url);
+const b=fs.readFileSync(file);assert.equal(b.readUInt32LE(0),0x46546c67);assert.equal(b.readUInt32LE(4),2);assert.equal(b.readUInt32LE(8),b.length);
+const j=JSON.parse(b.subarray(20,20+b.readUInt32LE(12)));
+assert.match(j.asset.extras.author,/Lionsharp/);assert.match(j.asset.extras.license,/CC-BY-4.0/);
+for(const name of ['Object_8','Object_9','Object_11','Object_12','Object_88','Object_89','Object_117','Object_118'])assert(j.nodes.some(n=>n.name===name),`Missing wheel part ${name}`);
+assert(j.extensionsUsed.includes('EXT_meshopt_compression'));
+assert.match(fs.readFileSync(new URL('../public/environment/venice-sunset.hdr',import.meta.url)).subarray(0,100).toString(),/#\?RADIANCE/);
+console.log(`PASS: ${(b.length/1e6).toFixed(2)} MB GLB, embedded author/license, 8 wheel parts, meshopt compression, Radiance HDR.`);
