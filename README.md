@@ -26,6 +26,34 @@ npm run test:sim       # headless jsdom smoke test
 
 ---
 
+## 🎬 ReelForge — offline script-to-video studio (Python)
+
+**`reelforge/`** turns a Markdown script into finished 1080p videos — **16:9 and
+9:16** — with animated scenes, transitions, subtitles (active-word highlight),
+offline TTS narration and ducked background music. Pure Python + FFmpeg:
+no GPU, no paid APIs, no network at render time, peak RAM **62 MB**.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -e ".[tts,dev]"
+.venv/bin/reelforge doctor                     # environment report
+.venv/bin/reelforge build examples/demo.md -o out/demo   # both aspects + GIF preview
+.venv/bin/python -m pytest tests/ -q           # 130 tests
+```
+
+| Piece | Tool | Status |
+|---|---|---|
+| Encode / probe / mix / duck | FFmpeg 9.0 (static via PyPI) | ✅ integrated |
+| Narration track assembly | MoviePy 2 `CompositeAudioClip` (FFmpeg fallback) | ✅ integrated |
+| Offline TTS | espeak-ng (`espeakng-loader` wheel) | ✅ integrated |
+| Motion/easing model | own engine (Motion Canvas-style, browser-free) | ✅ equivalent |
+| ASR subtitles | whisper.cpp | ❌ models/build hosts blocked here — documented |
+| Interactive editor | OpenCut | ❌ GUI-only — documented |
+
+Full research, capability matrix, measured benchmarks and honest limitations:
+[`docs/VIDEO_AI_SYSTEM.md`](./docs/VIDEO_AI_SYSTEM.md).
+
+---
+
 ## ✨ What it does
 
 | Module | Source | Status |

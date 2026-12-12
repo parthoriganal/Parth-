@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reelforge"
+version = "1.0.0"
+description = "Offline script-to-video studio: scenes, typography, transitions, subtitles, audio sync and 1080p exports (16:9 + 9:16) powered by FFmpeg, Pillow and MoviePy."
+readme = "docs/VIDEO_AI_SYSTEM.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "pillow>=9.0",
+    "numpy>=1.22",
+    "imageio-ffmpeg>=0.4.8",
+    "moviepy>=2.0",
+]
+
+[project.optional-dependencies]
+tts = ["espeakng-loader>=0.1.1"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+reelforge = "reelforge.cli:main"
+
+[tool.setuptools]
+packages = ["reelforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: full-resolution renders (still enabled by default; use -m 'not slow' to skip)",
+]
