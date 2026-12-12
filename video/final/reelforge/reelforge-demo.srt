@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:05,280
+This is ReelForge. A complete video studio that runs entirely on this machine.
+
+2
+00:00:05,280 --> 00:00:11,098
+You write a script. ReelForge turns it into scenes, narration, subtitles and a
+
+3
+00:00:11,098 --> 00:00:12,440
+finished ten-eighty-p video.
+
+4
+00:00:12,440 --> 00:00:17,180
+Seven templates, two aspect ratios, and zero paid APIs.
+
+5
+00:00:17,180 --> 00:00:22,110
+Cloud editors charge rent and need a network. ReelForge needs neither.
+
+6
+00:00:22,110 --> 00:00:27,847
+The whole pipeline is plain Python and FFmpeg. Every frame is drawn with Pillow and
+
+7
+00:00:27,847 --> 00:00:29,760
+piped straight into the encoder.
+
+8
+00:00:29,760 --> 00:00:33,480
+If you cannot run it and verify it, it does not count.
+
+9
+00:00:33,480 --> 00:00:37,320
+Grab the script, run the build, and ship your video.

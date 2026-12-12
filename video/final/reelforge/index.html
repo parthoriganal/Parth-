@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelForge — finished renders</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0b0d12; color:#e8ecf2; font:15px/1.55 system-ui, sans-serif;
+         margin:0; padding:32px 20px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  p.sub { color:#8a94a5; margin:0 0 26px; }
+  .grid { display:grid; gap:26px; grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+          max-width:1100px; margin:0 auto; }
+  .card { background:#141820; border:1px solid #2d3544; border-radius:14px; overflow:hidden; }
+  .card h2 { font-size:14px; margin:0; padding:12px 16px; border-bottom:1px solid #2d3544;
+             display:flex; justify-content:space-between; align-items:center; }
+  .tag { font:11px ui-monospace, monospace; background:#1a3a5c; color:#8ac1ff;
+         border-radius:99px; padding:2px 9px; }
+  video, img { width:100%; display:block; background:#000; }
+  .portrait video { max-height:560px; width:auto; margin:0 auto; }
+  .meta { padding:10px 16px 14px; color:#8a94a5; font-size:12.5px; }
+  .meta a { color:#58a6ff; }
+  footer { text-align:center; color:#5c6675; font-size:12.5px; margin-top:30px; }
+  code { background:#1a1f29; padding:1px 6px; border-radius:5px; color:#ffd27d; }
+</style>
+</head>
+<body>
+<h1>🎬 ReelForge — finished renders</h1>
+<p class="sub">Offline script-to-video build · 37.3 s · 24 fps · TTS narration + ducked music · generated on this machine</p>
+
+<div class="grid">
+  <div class="card">
+    <h2>reelforge-demo_16x9.mp4 <span class="tag">1920×1080</span></h2>
+    <video controls preload="metadata" src="reelforge-demo_16x9.mp4"></video>
+    <div class="meta">H.264 +faststart · AAC 44.1 kHz · 45 fps render ·
+      <a href="reelforge-demo_16x9.mp4" download>download</a></div>
+  </div>
+
+  <div class="card portrait">
+    <h2>reelforge-demo_9x16.mp4 <span class="tag">1080×1920</span></h2>
+    <video controls preload="metadata" src="reelforge-demo_9x16.mp4"></video>
+    <div class="meta">Shorts / Reels / TikTok format ·
+      <a href="reelforge-demo_9x16.mp4" download>download</a></div>
+  </div>
+
+  <div class="card">
+    <h2>Preview GIF <span class="tag">6 s loop</span></h2>
+    <img src="reelforge-demo_preview.gif" alt="preview">
+    <div class="meta"><a href="reelforge-demo_preview.gif" download>download</a></div>
+  </div>
+
+  <div class="card">
+    <h2>Subtitles <span class="tag">SRT</span></h2>
+    <div class="meta" style="padding-top:14px">
+      Sidecar captions with active-word timing:<br>
+      <a href="reelforge-demo.srt" download>reelforge-demo.srt</a>
+      <br><br>Source script:
+      <code>examples/demo.md</code> · rebuild:
+      <code>reelforge build examples/demo.md -o out/final</code>
+    </div>
+  </div>
+</div>
+
+<footer>Rendered by ReelForge — Pillow frames piped straight into FFmpeg · 62 MB RAM · no GPU · no cloud</footer>
+</body>
+</html>
