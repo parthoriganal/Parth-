@@ -220,8 +220,11 @@ def build(
     if preview and first_output:
         gif = os.path.join(out_dir, f"{slug}_preview.gif")
         try:
-            make_preview_gif(first_output, gif, seconds=min(6.0, timeline.total),
-                             width=640, fps=min(12, timeline.fps))
+            # skip the first beats so the opening frame shows content
+            lead = 0.6 if timeline.total > 2.0 else 0.0
+            make_preview_gif(first_output, gif,
+                             seconds=min(6.0, max(1.0, timeline.total - lead)),
+                             width=640, fps=min(12, timeline.fps), start=lead)
             result.preview = gif
         except Exception as exc:
             warnings.append(f"preview gif failed: {exc}")

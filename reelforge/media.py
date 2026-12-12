@@ -173,18 +173,19 @@ def probe_duration(path: str) -> float:
 
 
 def make_preview_gif(mp4: str, out_gif: str, *, seconds: float = 6.0, width: int = 640,
-                     fps: int = 12) -> str:
-    """Export a short GIF preview from an MP4 (palette-perfect, single pass)."""
+                     fps: int = 12, start: float = 0.0) -> str:
+    """Export a short GIF preview from an MP4 (palette-perfect, single pass).
+
+    `start` skips the opening frames so the GIF's first frame is not a blank
+    entrance-animation beat.
+    """
     vf = (
         f"fps={fps},scale={width}:-2:flags=lanczos,"
         "split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer:bayer_scale=5"
     )
-    run(
-        [
-            ffmpeg_exe(), "-y", "-hide_banner", "-loglevel", "error",
-            "-t", f"{seconds}", "-i", mp4,
-            "-vf", vf, "-loop", "0", out_gif,
-        ],
-        timeout=300,
-    )
+    cmd = [ffmpeg_exe(), "-y", "-hide_banner", "-loglevel", "error"]
+    if start > 0:
+        cmd += ["-ss", f"{start}"]
+    cmd += ["-t", f"{seconds}", "-i", mp4, "-vf", vf, "-loop", "0", out_gif]
+    run(cmd, timeout=300)
     return out_gif
