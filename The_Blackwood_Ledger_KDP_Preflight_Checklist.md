@@ -1,41 +1,39 @@
-# The Blackwood Ledger — KDP Preflight Checklist
+# The Blackwood Ledger — Final Interior KDP Preflight
 
-**Preflight date:** 13 December 2026  
-**Interior reviewed:** `The_Blackwood_Ledger_FINAL_REPAIRED_Interior.pdf`  
-**Cover reviewed:** No — the cover source PDF was not supplied or present in the repository.
+**Date:** 13 December 2026  
+**File:** `The_Blackwood_Ledger_FINAL_REPAIRED_Interior.pdf`  
+**Scope:** Interior PDF only; no cover PDF was supplied for this pass.
 
-## Interior PDF
+## Interior checks
 
-| Requirement | Status | Result / evidence |
+| Check | Status | Result |
 |---|---|---|
-| Final page count is 144 | **PASS** | 144 pages; source and repaired export page counts match. |
-| 7 × 10 in trim | **PASS** | Each page is 504 × 720 pt. MediaBox and CropBox are consistent on all pages. |
-| Inside and outside margins | **PASS** | Nearest drawn content is about 0.411 in from a trim edge; minimum inside/outside limits for a 144-page paperback are cleared. |
-| Bleed requirement | **PASS** | No interior art reaches the trim edge; a no-bleed 7 × 10 in interior is appropriate. |
-| Fonts embedded | **PASS** | All 12 referenced font programs are embedded and extractable, including the repair faces. |
+| Page count | **PASS** | Exactly 144 pages; unchanged from the source. |
+| Trim size | **PASS** | Every page is 504 × 720 pt (7 × 10 in). MediaBox and CropBox are consistent. |
+| Margins / printable area | **PASS** | No text or vector artwork crosses trim. Nearest drawn content is about 0.411 in from the right edge and 0.55 in from the left, clearing the usual 144-page KDP minimums (0.375 in inside, 0.25 in outside). |
+| Interior bleed | **PASS** | No edge-to-edge interior artwork; the no-bleed 7 × 10 in interior is appropriate. |
+| Font embedding | **PASS** | All 12 referenced font programs are embedded and extractable. |
 | Image resolution | **PASS** | Seven placed image instances; minimum effective resolution is approximately 401 dpi. |
-| Text and graphics inside printable/trim area | **PASS** | No text or vector drawings extend outside the final trim box after the repairs. |
-| Password protection / encryption | **PASS** | PDF is not encrypted. |
-| Blank pages | **PASS** | No blank pages detected. |
-| Missing content / page sequence | **PASS** | 144-page sequence retained; sorted text comparison matches the source except for the intentional Case 19 classification correction. |
-| Rendering errors | **PASS** | All 144 pages rendered and reviewed in contact sheets; repaired pages were additionally checked at larger scale. |
-| Puzzle-content protection | **PASS** | Only the Case 19 index label changed. Its Caesar/reversal operations were tested against the existing plaintext; the 22-letter meta sequence and final answer are unchanged. No broader mathematical verification is claimed. |
-| Worksheet/grid/table line weight | **PASS** | 2,342 companion vector strokes at 0.75 pt added across 55 dense table, worksheet and deduction-grid pages; lighter decorative rules were retained. |
+| PDF encryption | **PASS** | Not password-protected or encrypted. |
+| Blank pages | **PASS** | None detected. |
+| Page numbering / sequence | **PASS** | 144-page order and existing printed page numbers are retained. |
+| Rendering / integrity | **PASS** | All 144 pages rendered individually at 1:1. No missing or corrupted page content found. |
+| Heading fit | **PASS** | Known banner overflow repairs remain contained; the complete Case 23 index title now fits in its original column on page 143. |
+| Tables, grids and worksheets | **PASS** | Existing writing areas and table layout are preserved; thin worksheet/grid strokes remain reinforced at 0.75 pt where appropriate. |
+| Internal references | **PASS** | TOC destinations, exhibit references A–I, hint groups, answer-key verdict starts, and case references were checked and remain consistent. |
+| Puzzle-content protection | **PASS** | No story, clues, puzzle answers, grid logic, meta-clue letters, or final answer were changed. Selected cipher/transposition/book-cipher outputs were independently recomputed; this is not a full uniqueness audit of every logic puzzle. |
+| Source comparison | **PASS** | Page-by-page render comparison found only the intended page-143 title-cell change. All other page renders are unchanged. |
 
-## Cover PDF — not preflightable without the source
+## Cover / whole-package checks
 
-| Requirement | Status | Result / evidence |
+| Check | Status | Result |
 |---|---|---|
-| Existing cover design and branding preserved | **FAIL — BLOCKED** | No cover PDF supplied or found; there is no source to edit without risking a redesign. |
-| 7 × 10 in trim and 144-page spine | **FAIL — BLOCKED** | Interior is verified at 7 × 10 in and 144 pages, but the cover cannot be checked against it. |
-| White-paper spine width | **FAIL — BLOCKED** | Estimated planning value only: 144 × 0.002252 in ≈ 0.324288 in. Actual cover/template not available to compare. |
-| Full-wrap dimensions and bleed | **FAIL — BLOCKED** | Estimated planning size only: approximately 14.5743 × 10.25 in with 0.125 in outer bleed. Verify against the current KDP template/calculator before export. |
-| Front, spine and back artwork/alignment | **FAIL — BLOCKED** | Cannot inspect without the cover source. |
-| Author name “Parth Gosara” | **FAIL — BLOCKED** | Cannot verify the cover attribution without the cover source. |
-| Barcode area, safe zones, image resolution, embedded fonts, password status | **FAIL — BLOCKED** | These cover-specific properties cannot be checked until the PDF is supplied. |
-| `The_Blackwood_Ledger_FINAL_REPAIRED_Cover.pdf` deliverable | **FAIL — NOT GENERATED** | No placeholder or independently resized cover was created. |
+| Cover source available | **FAIL — BLOCKED** | No cover PDF was supplied; there is no source cover to inspect or repair. |
+| 7 × 10 in cover trim / 144-page spine | **FAIL — NOT VERIFIED** | Interior trim and count are confirmed, but the cover cannot be checked against them. |
+| White-paper spine and full-wrap dimensions | **FAIL — NOT VERIFIED** | Must be checked against the current KDP cover calculator/template using the final 144-page interior and white-paper selection. |
+| Cover art, author name, front/spine/back alignment, bleed, safe zones, barcode zone, images and embedded fonts | **FAIL — NOT VERIFIED** | All are cover-specific and cannot be inspected without the cover file. |
 
-## Release decision
+## Release status
 
-**Interior:** preflight checks passed for the supplied print interior.  
-**Cover / complete paperback package:** **not yet release-ready**; upload the exact source cover PDF so its artwork can be preserved and its final wrap checked against the verified 144-page interior and white-paper assumption.
+**Interior preflight: PASS.**  
+**Complete paperback package: NOT CERTIFIED** until the print-ready cover PDF is supplied and checked against the final 144-page white-paper specification. This interior-only report is not a guarantee of KDP acceptance.

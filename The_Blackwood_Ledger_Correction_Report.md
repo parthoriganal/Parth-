@@ -1,69 +1,71 @@
-# The Blackwood Ledger — Interior Correction Report
+# The Blackwood Ledger — Final QC & Correction Report
 
 **Date:** 13 December 2026  
-**Source reviewed:** `The_Blackwood_Ledger_FINAL_Interior.pdf` (144 pages)  
-**Repaired export:** `The_Blackwood_Ledger_FINAL_REPAIRED_Interior.pdf`  
-**Status:** Interior repaired and preflighted; cover work is blocked because no cover PDF was supplied or found in the repository.
+**QC source:** `The_Blackwood_Ledger_FINAL_REPAIRED_Interior.pdf` (144 pages)  
+**Final export:** `The_Blackwood_Ledger_FINAL_REPAIRED_Interior.pdf`  
+**Result:** Final page-143 index truncation repaired. The interior passes the technical checks listed in the accompanying preflight checklist. The cover is not part of this supplied interior and remains unverified.
 
-## Executive summary
+## Change made in this final pass
 
-The supplied interior was repaired in-place at the PDF level, preserving the book’s 7 × 10 in trim, 144-page sequence, visual identity, story, clues, solutions and cross-case content. I rendered and reviewed all 144 pages in contact sheets against the source; the identified heading pages were also inspected at larger scale. Text comparison confirms that the only textual change is the Case 19 classification in the evidence index. The additional edits are layout-only heading repairs and vector stroke reinforcement.
+### Page 143 — complete Case 23 title
 
-The attached source was the interior only. No `The_Blackwood_Ledger_FINAL_Cover.pdf` was attached or found in the working tree, so no repaired cover export was fabricated. The cover design, author credit, spine, barcode area and final wrap dimensions remain unverified until the original cover PDF is provided.
+The evidence-index entry previously read **“The Sub-Chapel Vault & Final…”**. It now reads in full:
 
-## Corrections completed
+> **The Sub-Chapel Vault & Final Accusation**
 
-| Interior page | Correction |
+The title is unchanged in meaning and matches the Case 23 dossier title on page 80. It is set at 7.8 pt in the existing DM Sans-style face, aligned at the existing title-column inset, and fits inside the original title column without moving other columns, changing row heights, or modifying page references. It remains legible at page size and is not clipped.
+
+## Repairs retained from the supplied repaired base
+
+These production fixes were already present in the supplied source and remain intact in this final export:
+
+| Page(s) | Retained correction |
 |---|---|
-| 15 | Resized the Exhibit A heading from 14 pt to 13.2 pt so the complete heading sits inside its existing title panel. Wording and panel design are unchanged. |
-| 34 | Resized “OAKHAVEN ESTATE CONSERVATORY & BOTANICAL REGISTRY” from 14 pt to 12 pt and contained it within the existing Exhibit D banner. The original overflow beyond the banner/trim is removed. |
-| 47 | Resized the Exhibit E heading from 14 pt to 13.4 pt so “1924 WATCHMAN’S TIME-CLOCK & TURN-KEY REGISTRY” stays inside its intended panel. |
-| 67 | Resized “INNER SANCTUM DUAL-LOCK PROTOCOL MEMORANDUM” from 14 pt to 12.8 pt and contained it in its Exhibit H heading band. |
-| 134 | Reflowed the existing 12.5 pt heading “CASE 23 SOLUTION: THE SUB-CHAPEL VAULT & FINAL ACCUSATION” into two aligned lines inside the original band. No title words or verdict content changed. |
-| 143 | Corrected Case 19’s format label from “Atbash + Caesar” to “String Reversal + Caesar.” This changes the index label only; the puzzle, hints, proof and answer remain unchanged. |
+| 15 | Exhibit A heading reduced to 13.2 pt to fit its banner. |
+| 34 | Conservatory & Botanical Registry heading resized to 12 pt and contained in its banner. |
+| 47 | Exhibit E heading reduced to 13.4 pt to fit its banner. |
+| 67 | Inner Sanctum heading reduced to 12.8 pt and contained in its banner. |
+| 134 | Case 23 solution heading wrapped into two lines in its original band; title wording retained. |
+| 143 | Case 19 format label reads “String Reversal + Caesar,” matching the actual two-stage cipher. |
+| 55 dense worksheet/table/grid pages | 2,342 companion vector strokes at 0.75 pt reinforce thin lines while preserving original line colors and geometry. |
 
-The typography repairs use embedded Cinzel-family display text for the resized/reflowed headings and an embedded DM Sans-family face for the table correction. The visual weight and vintage archival treatment are retained.
+No other typography enlargement was made in this pass: a page-by-page review did not justify broad changes that could crowd the worksheets or alter the existing layout. Main prose remains at its existing comfortable sizes; compact table/index labels were kept within their designed cells.
 
-## Case 19 mechanism check
+## Full visual and document comparison
 
-This check was limited to the specific classification correction; it is **not** a claim that every puzzle in the book was mathematically re-solved.
+- Rendered **all 144 pages individually at 1:1 page scale** and visually reviewed high-resolution contact sheets covering every page.
+- Compared rendered output with the supplied source. The only pixel difference is on **page 143**, confined to the Case 23 title cell at approximately **x=88–237 pt, y=548–557 pt**. All other page renders are unchanged.
+- All pages render at 504 × 720 pt. No blank pages, missing images, corrupted elements, text outside trim, or vector drawings outside trim were found.
+- The Case 23 title cell now ends within its 160 pt column (x=83–243 pt); other table columns, row rules and page number remain unchanged.
+- Contents and cross-reference checks: TOC destinations, exhibit pages A–I, hint groups, answer-key verdict starts for Cases 00–23, and page references remain consistent.
+- The 22 meta-clue letters remain `OAKHAVENVAULTNORASEVEN`; the final synthesis remains **OAKHAVEN VAULT NORA SEVEN**.
 
-The Case 19 ciphertext is `QJUFMH SJAFMPFT MYFJSJG`. Applying the printed Caesar decryption (−5) produces `LEPAHC NEVAHKAO HTAENEB`. Reversing the entire resulting string produces **BENEATH OAKHAVEN CHAPEL**, matching the existing solution on pages 126–127. The case’s meta-clue letter remains **E**. That result confirms “String Reversal + Caesar,” not Atbash.
+## Independent puzzle spot-checks
 
-## Worksheet, table and deduction-grid strokes
+The following transformations were independently run against the printed inputs and existing key outputs:
 
-Added **2,342 vector companion strokes at 0.75 pt** on 55 dense worksheet/table/grid pages, retaining the source line colors and geometry. Thin running-header separators and lighter decorative rules were intentionally left alone. The visual review found the reinforced grids clearer without becoming heavy.
+- **Case 02:** Caesar −7 → `MEET AT BOATHOUSE MIDNIGHT`.
+- **Case 07:** Polybius coordinates → `VAULT KEY SEVEN`.
+- **Case 10:** Vigenère decryption with RAVEN → `CHECK THE NORTH ALTAR`.
+- **Case 13:** Three-rail reconstruction → `THE ARCHIVIST ATTACKS AT THREE`.
+- **Case 17:** Offset coordinates → `WATCH THE HIDDEN KEY`.
+- **Case 19:** Caesar −5 followed by whole-string reversal → `BENEATH OAKHAVEN CHAPEL`.
 
-Pages reinforced: 3, 5–6, 9–10, 13, 15, 17, 19, 21, 23–25, 27–29, 31, 33–35, 37, 39, 41, 43–45, 47, 49, 51, 53, 55–57, 59, 61, 63–64, 69, 71, 73, 75, 77–78, 88, 90, 96, 106, 112, 116, 118, 124, 132, 138–139, 143.
+These checks support the referenced transformations and the Case 19 classification. They are **not** a complete mathematical uniqueness audit of every logic-grid or deduction puzzle. No contradiction was found during this production and reference review; no puzzle clues, answers or solutions were edited.
 
-## Content and visual quality-control results
+## Interior technical facts
 
-- **144/144 pages** rendered and visually reviewed in contact sheets; the six repaired title/index pages were additionally inspected at larger scale.
-- Source-to-output rendered comparison showed changes only on the intended title/index repairs and the line-reinforcement pages.
-- Position-sorted text comparison found only one textual difference: the corrected Case 19 index classification on page 143. All other page text matches the source.
-- Table of contents destinations were checked against their section-opening pages.
-- Exhibit references A–I were checked against the exhibit pages.
-- The answer-key index was checked for Cases 00–23 and the corresponding verdict-page starts; the hint ranges were checked against the referenced hint sections.
-- The 22 meta-clue letters still assemble as `OAKHAVENVAULTNORASEVEN`.
-- The final synthesis still states **OAKHAVEN VAULT NORA SEVEN**; culprit and accomplices are unchanged.
-- All pages contain content; no blank pages were found. No text or vector artwork is outside the final trim box.
-- All source story, clues, hints, explanations and solution pages remain present. No broader puzzle-math verification is claimed.
-
-## Interior export facts
-
-- **144 pages**, each **504 × 720 pt (7 × 10 in)**; MediaBox and CropBox are consistent throughout.
+- **144 pages**, **7 × 10 in** (504 × 720 pt); page size is unchanged.
+- CropBox and MediaBox match throughout; no interior bleed artwork reaches the trim edge.
+- **12 referenced font programs** are embedded and extractable.
+- Seven placed image instances; minimum effective resolution is approximately **401 dpi**.
 - PDF is not encrypted or password-protected.
-- All 12 referenced font programs, including the two added repair faces, are embedded and extractable.
-- Seven placed image instances were checked; the minimum effective resolution is approximately **401 dpi**.
-- Artwork does not require interior bleed; the final interior uses the original trim size.
-- The nearest drawn content boundary is approximately **0.411 in** from the trim edge (leftmost content approximately 0.55 in). For a 144-page paperback, these measured extents clear the usual 0.375 in minimum inside margin and 0.25 in outside margin.
+- No text or vector artwork lies outside the trim; the nearest drawn content is about 0.411 in from the right trim edge and 0.55 in from the left.
 
-**Repaired interior SHA-256:** `62fcf4dab870bc9928fc88ad72b944fd9bdf1186185aa06e5b1fecdcfa8c5cd0`
+**Final PDF SHA-256:** `f182522d495dd60c318582b29186423169f432437659343cf4994c600dd57afd`
 
-## Cover status and next step
+## Remaining issues / limits
 
-No cover source was available, so the requested `The_Blackwood_Ledger_FINAL_REPAIRED_Cover.pdf` was **not generated**. Without it I cannot responsibly confirm or preserve the existing cover artwork, author name, barcode area, spine alignment or wrap dimensions.
-
-For planning only, using the stated 7 × 10 in trim, 144 pages and white-paper assumption, a common KDP spine estimate is `144 × 0.002252 in = 0.324288 in`; including 0.125 in bleed on the outside edges yields an estimated full-wrap size of **14.5743 × 10.25 in**. This is not a verification of the missing cover file; the final cover should be compared with the current KDP cover template/calculator before upload.
-
-**Required to finish the cover deliverable:** upload `The_Blackwood_Ledger_FINAL_Cover.pdf` (or the exact print-ready cover source).
+- **No interior production defect remains identified in this pass.**
+- A complete paperback package cannot be certified from this interior alone. No source cover PDF was supplied in this task; cover wrap dimensions, spine, author credit, artwork, safe zones and cover-specific KDP checks remain unverified.
+- This report does not claim that every logic puzzle has been independently proven unique; only the transformations listed above were directly recomputed.
